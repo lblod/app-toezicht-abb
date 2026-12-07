@@ -6,7 +6,7 @@
   - `sparql-parser` 0.0.15,
   - `mu-cache` 2.2.0,
   - `mu-cl-resources` 1.27.2,
-  - `mu-file-service` 3.5.1,
+  - `mu-file-service` 3.5.3,
   - `mu-search` 0.12.1,
   - `mu-search-elastic-backend` 1.3.1.
 

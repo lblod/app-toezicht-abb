@@ -116,7 +116,7 @@ services:
     restart: always
     logging: *default-logging
   file:
-    image: semtech/mu-file-service:3.5.1
+    image: semtech/mu-file-service:3.5.3
     volumes:
       - ./data/files:/share
     labels:
