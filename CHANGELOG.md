@@ -1,5 +1,5 @@
 # Changelog
-## Unreleased
+## v1.54.0 (2026-12-08)
 - [DL-7609] Bump core semtech services:
   - `mu-identifier` 1.11.0,
   - `mu-dispatcher` 2.1.1,
