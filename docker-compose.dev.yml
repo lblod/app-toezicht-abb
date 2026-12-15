@@ -27,3 +27,5 @@ services:
     restart: "no"
   op-public-consumer:
     restart: "no"
+  check-url:
+    restart: "no"
