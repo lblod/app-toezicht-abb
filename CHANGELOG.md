@@ -4,7 +4,7 @@
 
 ### Deploy notes
 ```
-drc restart database dispatcher
+drc restart database dispatcher toezicht-abb
 drc up -d check-url database dispatcher
 ```
 
