@@ -44,6 +44,11 @@
 
 (type-cache::add-type-for-prefix "http://mu.semte.ch/sessions/" "http://mu.semte.ch/vocabularies/session/Session")
 
+;; needed by the check-url-service: it queries the sessions graph (in its
+;; own scope) to verify the session is logged in
+(define-graph sessions ("http://mu.semte.ch/graphs/sessions")
+  ("http://mu.semte.ch/vocabularies/session/Session" -> _))
+
 (define-graph graph-public ("http://mu.semte.ch/graphs/public")
   ("foaf:Person" -> _)
   ("foaf:OnlineAccount" -> _)
@@ -114,6 +119,16 @@
                 ext:sessionRole ?role .
             VALUES ?role { \"ABBDatabankToezicht-DatabankToezichtEditeur\" }
             }")
+
+(supply-allowed-group "logged-in"
+  :parameters ()
+  :query "PREFIX session: <http://mu.semte.ch/vocabularies/session/>
+          SELECT ?account WHERE { <SESSION_ID> session:account ?account } LIMIT 1")
+
+(with-scope "http://services.semantic.works/check-url-service"
+  (grant (read)
+    :to-graph (sessions)
+    :for-allowed-group "logged-in"))
 
 (grant (read)
   :to-graph (graph-public)

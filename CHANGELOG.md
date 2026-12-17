@@ -1,4 +1,13 @@
 # Changelog
+## Unreleased
+- [DL-7568],[DL-7703]: Improve UX of download functionality in Toezicht
+
+### Deploy notes
+```
+drc restart database dispatcher toezicht-abb
+drc up -d check-url database dispatcher
+```
+
 ## v1.54.0 (2026-12-08)
 - [DL-7609] Bump core semtech services:
   - `mu-identifier` 1.11.0,
