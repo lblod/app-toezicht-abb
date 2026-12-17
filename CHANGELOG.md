@@ -5,7 +5,7 @@
 ### Deploy notes
 ```
 drc restart database dispatcher
-drc up -d
+drc up -d check-url database dispatcher
 ```
 
 ## v1.54.0 (2026-12-08)
