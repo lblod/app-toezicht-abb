@@ -4,8 +4,8 @@
 
 ### Deploy notes
 ```
-drc restart database dispatcher toezicht-abb
-drc up -d check-url database dispatcher
+drc restart database dispatcher
+drc up -d check-url database dispatcher toezicht-abb
 ```
 
 ## v1.54.0 (2026-12-08)
